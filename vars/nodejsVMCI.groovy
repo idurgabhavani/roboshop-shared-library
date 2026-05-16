@@ -1,0 +1,1 @@
+// this is centralized pipline for nodejs applications
